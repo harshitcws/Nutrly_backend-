@@ -1,0 +1,7 @@
+<script>start("/Users/cws/Desktop/NUTRLY/Nutrly Admin panal/dist/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("assets","assets",1,128,"128 B",1756969126,"9/4/25, 12:28:46 PM");</script>
+<script>addRow("3dlogo.ico","3dlogo.ico",0,4286,"4.2 kB",1756969126,"9/4/25, 12:28:46 PM");</script>
+<script>addRow("index.html","index.html",0,871,"871 B",1756969162,"9/4/25, 12:29:22 PM");</script>
+<script>addRow("logoo.png","logoo.png",0,58946,"57.6 kB",1756969126,"9/4/25, 12:28:46 PM");</script>
+<script>addRow("vite.svg","vite.svg",0,1497,"1.5 kB",1756969126,"9/4/25, 12:28:46 PM");</script>
